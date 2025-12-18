@@ -1,0 +1,122 @@
+main {
+    position: relative;
+    width: 100%;
+    min-height: 800px;
+}
+
+main h2.the {
+    color: #898F8F;
+    font-size: 24px;
+    font-weight: 500;
+    margin-top: 10px;
+    text-align: center;
+}
+
+main h1.our {
+    color: #FFCC00;
+    font-size: 48px;
+    font-weight: 900;
+    margin-top: 50px;
+    text-align: center;
+}
+
+img.logo {
+    display: block;
+    margin: 20px auto 0 auto;
+}
+
+img.logoline1 {
+    position: absolute;
+    top: 175px;
+    left: 52%;
+}
+
+img.logoline2 {
+    position: absolute;
+    top: 175px;
+    right: 52%;
+}
+
+main div.team-photo {
+    position: absolute;
+    top: 300px;
+    left:0px;
+    text-align: center;
+    width: 50%;
+    border-right: 1px solid #FFCC00;
+    padding: 100px 0 100px 0;
+    margin: 0;
+}
+
+main div.profile  {
+    position: absolute;
+    top: 300px;
+    right:10px;
+    text-align: center;
+    width: 50%;
+    padding: 100px 0 100px 0;
+    margin: 0;
+}
+
+main div.profile h1.sah {
+    color: #666666;
+    font-size: 36px;
+    font-weight: 900;
+    margin-bottom: 40px;
+}
+
+main div.profile img.lines {
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+main div.profile h2.front {
+    color: #898F8F;
+    font-size: 24px;
+    font-weight: 500;   
+    margin-bottom: 20px;
+}
+
+main div.profile div.icons {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    justify-content: center;
+}
+
+main div.profile div.icons img {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+main div.profile div.icons img:hover {
+    scale: 1.05;
+}
+
+main div.profile p {
+    width: 80%;
+    margin: 40px auto;
+    text-align: center;
+}
+
+main div.profile img.line {
+    display: block;
+    margin: 20px auto;
+}
+
+main div.profile button {
+    background:none;
+    border: 1px solid #FFCC00;
+    color: #898F8F;
+    padding: 5px 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+main div.profile button:hover {
+    background: #FFCC00;
+    color: #333333;
+    scale: 1.05;
+    transition: all 0.3s ease;
+}
